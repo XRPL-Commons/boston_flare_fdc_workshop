@@ -1,0 +1,4 @@
+@flare-periphery/=dependencies/flare-periphery-0.1.37/
+@openzeppelin/contracts/=dependencies/@openzeppelin-contracts-5.2.0-rc.1/
+forge-std/=dependencies/forge-std-1.9.5/
+dependencies/flare-periphery-0.1.37/dependencies/forge-std-1.9.5/=dependencies/forge-std-1.9.5/
